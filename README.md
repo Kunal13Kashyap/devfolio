@@ -60,11 +60,6 @@ The current page displays Kunal Kashyap’s details by default. Personal values 
 
 Edit only these content values to retain the existing layout and visual styling.
 
-## Screenshots
-
-- **Desktop:** _Add a desktop screenshot here._
-- **Mobile:** _Add a mobile screenshot here._
-
 ## Author
 
 Kunal Kashyap  
