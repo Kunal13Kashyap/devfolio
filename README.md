@@ -47,18 +47,6 @@ cd devfolio
 
 Open `index.html` directly in a browser. No install or build command is needed. Keep the `assets` folder alongside `index.html` so the relative photo path resolves.
 
-## Personalisation
-
-The current page displays Kunal Kashyap’s details by default. Personal values are currently written directly in the HTML markup; there is no central configuration object. To reuse the design, edit these values in `index.html`:
-
-- **Name:** the text inside the `h1` element (`Kunal` and `Kashyap`). Update the page `<title>`, meta description and profile image `alt` text to match.
-- **Professional roles:** the text in `.role-primary` and `.role-secondary`.
-- **Location:** the `.folio` and `.location` text.
-- **Skills:** the three `.skill` elements in the “Core Technologies” section.
-- **Profile photo:** replace `assets/kunalformal.jpeg` with your image, or update the `src` on `.portrait` to a relative path in `assets`. Keep the existing image styles to preserve its crop and frame.
-- **GitHub and LinkedIn:** update the respective social links’ `href` attributes. Keep `target="_blank"` and `rel="noopener noreferrer"` in place.
-
-Edit only these content values to retain the existing layout and visual styling.
 
 ## Author
 
