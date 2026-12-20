@@ -69,4 +69,4 @@ Edit only these content values to retain the existing layout and visual styling.
 
 Kunal Kashyap  
 GitHub: [Kunal13Kashyap](https://github.com/Kunal13Kashyap)  
-LinkedIn: [kunalkashyap-dev](https://www.linkedin.com/in/kunalkashyap-dev)
+LinkedIn: [Kunal Kashyap](https://www.linkedin.com/in/kunalkashyap-dev)
